@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>ICT Seatwork</title>
+</head>
+  <style> 
+        body {
+            background-color: #dd7a73;
+            accent-color: #ce6294;
+            font-family: 'Times New Roman', Times, serif;
+            margin: 0;
+            padding: 20px;
+        }
+        .Club-box {
+            max-width: 520px;
+            background: #ffffff;
+            border-color: #ce6294;
+            padding: 16px;
+            border-radius: 10px;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+            margin: 16px auto;
+        }
+</style>
+<body>
+    <body>
+    <div class="container">
+        <a href="Home.html" class="btn btn-link mb-3">← Home</a>
+        <h1>Clubs Information</h1>
+    </div>
+    <script type="py" src="Dict.py"></script>
+</body>
+
+        <div class="mb-3">
+           <label for="club" class="form-label">Choose a club</label>
+           <select id="club" class="form-select">
+               <option value="" selected disabled>Select a club</option>
+               <option id="SClub">Science Club</option>
+               <option id="DClub">Dance Club</option>
+               <option id="CAClub">ComArts Club</option>
+               <option id="MBClub">Marching Band Club</option>
+               <option id="VVarsty">Volleyball Varsity</option>
+               <option id="BVarsity">Basketball Varsity</option>
+           </select><button class="btn btn-primary" py-click="Club info">Submit</button>
+        </div>
+    </div>
+</body>
